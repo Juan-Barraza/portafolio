@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Juan Barraza — Portfolio</title>
+    <title data-en="Juan Barraza — Portfolio">Juan Barraza — Portafolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap"
@@ -41,19 +41,26 @@
         JB.dev
       </a>
       <ul class="nav-links">
-        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#about" data-en="About">Sobre mí</a></li>
         <li><a href="#stack">Stack</a></li>
-        <li><a href="#projects">Proyectos</a></li>
-        <li><a href="#contact">Contacto</a></li>
+        <li><a href="#projects" data-en="Projects">Proyectos</a></li>
+        <li><a href="#contact" data-en="Contact">Contacto</a></li>
       </ul>
+      <button
+        type="button"
+        id="languageToggle"
+        class="filter-btn active"
+        aria-label="Cambiar a inglés"
+        title="Cambiar a inglés"
+      >EN</button>
     </nav>
 
     <!-- Hero -->
     <section class="hero">
       <div class="hero-grid"></div>
-      <div class="hero-number">12</div>
+      <div class="hero-number" data-project-count>13</div>
 
-      <div class="hero-tag">Disponible para proyectos</div>
+      <div class="hero-tag" data-en="Available for projects">Disponible para proyectos</div>
 
       <h1 class="hero-name">
         Juan
@@ -76,11 +83,11 @@
       </h1>
 
       <p class="hero-desc">
-        Desarrollador Full Stack & Backend Engineer.<br />
+        <span data-en="Full-stack developer &amp; backend engineer.">Desarrollador full stack e ingeniero de backend.</span><br />
         Go · Node.js · Python · Java · React · TypeScript · Ionic · Docker · Terraform. <br />
-        Construyo sistemas que escalan.
+        <span data-en="I build systems that scale.">Construyo sistemas que escalan.</span>
       </p>
-      <div class="hero-scroll">Scroll</div>
+      <div class="hero-scroll" data-en="Scroll">Desplázate</div>
     </section>
 
     <!-- Stack bar -->
@@ -95,14 +102,14 @@
           ><span class="stack-dot"></span>PostgreSQL</span
         >
         <span class="stack-item"><span class="stack-dot"></span>Docker</span>
-        <span class="stack-item"><span class="stack-dot"></span>REST APIs</span>
+        <span class="stack-item"><span class="stack-dot"></span><span data-en="REST APIs">APIs REST</span></span>
         <span class="stack-item"
           ><span class="stack-dot"></span>Tailwind CSS</span
         >
         <span class="stack-item"
-          ><span class="stack-dot"></span>Cloud Deploy</span
+          ><span class="stack-dot"></span><span data-en="Cloud deployment">Despliegue en la nube</span></span
         >
-        <span class="stack-item"><span class="stack-dot"></span>Ionic Dev</span>
+        <span class="stack-item"><span class="stack-dot"></span><span data-en="Ionic development">Desarrollo con Ionic</span></span>
         <!-- duplicate for loop -->
         <span class="stack-item"><span class="stack-dot"></span>Go</span>
         <span class="stack-item"><span class="stack-dot"></span>React 19</span>
@@ -113,31 +120,31 @@
           ><span class="stack-dot"></span>PostgreSQL</span
         >
         <span class="stack-item"><span class="stack-dot"></span>Docker</span>
-        <span class="stack-item"><span class="stack-dot"></span>REST APIs</span>
+        <span class="stack-item"><span class="stack-dot"></span><span data-en="REST APIs">APIs REST</span></span>
         <span class="stack-item"
           ><span class="stack-dot"></span>Tailwind CSS</span
         >
         <span class="stack-item"
-          ><span class="stack-dot"></span>Cloud Deploy</span
+          ><span class="stack-dot"></span><span data-en="Cloud deployment">Despliegue en la nube</span></span
         >
-        <span class="stack-item"><span class="stack-dot"></span>Ionic Dev</span>
+        <span class="stack-item"><span class="stack-dot"></span><span data-en="Ionic development">Desarrollo con Ionic</span></span>
       </div>
     </div>
 
     <!-- About -->
     <section id="about">
-      <div class="section-label">01 — Sobre mí</div>
+      <div class="section-label" data-en="01 — About me">01 — Sobre mí</div>
       <div class="about-grid">
         <div>
           <h2 class="about-headline fade-up">
-            Backend primero,<br />
+            <span data-en="Backend first,">Backend primero,</span><br />
             <em>Full Stack</em><br />
-            cuando importa.
+            <span data-en="when it matters.">cuando importa.</span>
           </h2>
           <div class="stats-row fade-up">
             <div>
-              <div class="stat-num">12</div>
-              <div class="stat-label">Proyectos</div>
+              <div class="stat-num" data-project-count>13</div>
+              <div class="stat-label" data-en="Projects">Proyectos</div>
             </div>
             <div>
               <div class="stat-num">6</div>
@@ -145,28 +152,28 @@
             </div>
             <div>
               <div class="stat-num">2</div>
-              <div class="stat-label">Mobile</div>
+              <div class="stat-label" data-en="Mobile">Móvil</div>
             </div>
           </div>
         </div>
         <div class="fade-up">
-          <p class="about-body">
-            Desarrollador con enfoque en arquitecturas backend robustas y APIs
-            bien diseñadas. Trabajo principalmente con Go y PostgreSQL en el
-            backend,tambien manejo tecnologias como los son Node.js, Java y
-            Python, Next.js (React) y TypeScript en el frontend.
+          <p
+            class="about-body"
+            data-en="I design APIs and backend systems, mainly with Go and PostgreSQL. I also work with Node.js, Java and Python. On the frontend, I use Next.js, React and TypeScript."
+          >
+            Diseño APIs y sistemas backend, principalmente con Go y PostgreSQL. También trabajo con Node.js, Java y Python. Para el frontend uso Next.js, React y TypeScript.
           </p>
-          <p class="about-body">
-            He construido sistemas de gestión, APIs REST con autenticación JWT,
-            una aplicacion mobile ya que estoy introduciendome mas en el
-            desarrollo mobile, y deploys en la nube. Me interesa la trazabilidad
-            de los datos, el diseño de esquemas de base de datos y la separación
-            de responsabilidades en el código.
+          <p
+            class="about-body"
+            data-en="I’ve built management systems, REST APIs with JWT authentication and mobile apps. In my AWS labs, I use Terraform to provision infrastructure and test how services handle failures."
+          >
+            He desarrollado sistemas de gestión, APIs REST con autenticación JWT y aplicaciones móviles. En mis laboratorios de AWS uso Terraform para crear infraestructura y probar cómo se comportan los servicios ante fallos.
           </p>
-          <p class="about-body">
-            Cuando el proyecto lo requiere, conecto el backend con interfaces
-            modernas — siempre buscando que el sistema sea mantenible a largo
-            plazo.
+          <p
+            class="about-body"
+            data-en="I care about data traceability and keeping responsibilities clear across the system, from the database schema to the user interface."
+          >
+            Me interesa que los datos se puedan rastrear y que cada parte del sistema tenga una responsabilidad clara, desde el esquema de la base de datos hasta la interfaz.
           </p>
         </div>
       </div>
@@ -174,7 +181,7 @@
 
     <!-- Stack -->
     <section id="stack" style="padding-top: 0">
-      <div class="section-label">02 — Stack técnico</div>
+      <div class="section-label" data-en="02 — Tech stack">02 — Stack técnico</div>
       <div class="skills-grid">
         <div class="skill-cell fade-up">
           <div class="skill-cat">Backend</div>
@@ -187,15 +194,15 @@
               line-height: 1.7;
               margin-top: 0.5rem;
             "
+            data-en="Layered and hexagonal architecture, DDD, REST APIs, JWT, raw SQL and ORMs."
           >
-            Arquitectura por capas, hexagonal, DDD, APIs REST, JWT, SQL puro,
-            ORM.
+            Arquitectura por capas y hexagonal, DDD, APIs REST, JWT, SQL puro y ORM.
           </p>
           <div class="skill-tags">
             <span class="skill-tag">Go</span>
             <span class="skill-tag">Fiber</span>
             <span class="skill-tag">Gin</span>
-            <span class="skill-tag">Neste.js</span>
+            <span class="skill-tag">NestJS</span>
             <span class="skill-tag">Spring</span>
             <span class="skill-tag">Django</span>
             <span class="skill-tag">Flask</span>
@@ -212,8 +219,9 @@
               line-height: 1.7;
               margin-top: 0.5rem;
             "
+            data-en="Single-page applications, state management and complex forms."
           >
-            SPAs modernas, state management, formularios complejos.
+            Aplicaciones de una sola página, gestión de estado y formularios complejos.
           </p>
           <div class="skill-tags">
             <span class="skill-tag">React</span>
@@ -226,7 +234,7 @@
           </div>
         </div>
         <div class="skill-cell fade-up">
-          <div class="skill-cat">Base de datos</div>
+          <div class="skill-cat" data-en="Databases">Bases de datos</div>
           <div class="skill-name">PostgreSQL</div>
           <p
             style="
@@ -236,18 +244,19 @@
               line-height: 1.7;
               margin-top: 0.5rem;
             "
+            data-en="Schema design, native enums, indexes and triggers."
           >
-            Diseño de esquemas, enums nativos, índices, triggers.
+            Diseño de esquemas, enums nativos, índices y triggers.
           </p>
           <div class="skill-tags">
             <span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">Migraciones</span>
-            <span class="skill-tag">SQL puro</span>
+            <span class="skill-tag" data-en="Migrations">Migraciones</span>
+            <span class="skill-tag" data-en="Raw SQL">SQL puro</span>
           </div>
         </div>
         <div class="skill-cell fade-up">
-          <div class="skill-cat">Infraestructura</div>
-          <div class="skill-name">Docker + Cloud</div>
+          <div class="skill-cat" data-en="Infrastructure">Infraestructura</div>
+          <div class="skill-name" data-en="Docker + Cloud">Docker + Nube</div>
           <p
             style="
               font-family: var(--font-mono);
@@ -256,21 +265,24 @@
               line-height: 1.7;
               margin-top: 0.5rem;
             "
+            data-en="Containers, CI/CD and infrastructure as code on AWS with Terraform."
           >
-            Contenedorización, CI/CD, deploys en la nube.
+            Contenedores, CI/CD e infraestructura como código en AWS con Terraform.
           </p>
           <div class="skill-tags">
             <span class="skill-tag">Docker</span>
             <span class="skill-tag">Docker Compose</span>
             <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">Jenkins</span>
             <span class="skill-tag">Render</span>
             <span class="skill-tag">Vercel</span>
             <span class="skill-tag">GitHub Actions</span>
           </div>
         </div>
         <div class="skill-cell fade-up">
-          <div class="skill-cat">Mobile</div>
-          <div class="skill-name">Desarrollo móvil - Ionic</div>
+          <div class="skill-cat" data-en="Mobile">Móvil</div>
+          <div class="skill-name" data-en="Mobile development with Ionic">Desarrollo móvil con Ionic</div>
           <p
             style="
               font-family: var(--font-mono);
@@ -279,6 +291,7 @@
               line-height: 1.7;
               margin-top: 0.5rem;
             "
+            data-en="Cross-platform mobile apps."
           >
             Aplicaciones móviles multiplataforma.
           </p>
@@ -290,8 +303,8 @@
           </div>
         </div>
         <div class="skill-cell fade-up">
-          <div class="skill-cat">Metodología</div>
-          <div class="skill-name">Arquitectura limpia</div>
+          <div class="skill-cat" data-en="Methodology">Metodología</div>
+          <div class="skill-name" data-en="Clean architecture">Arquitectura limpia</div>
           <p
             style="
               font-family: var(--font-mono);
@@ -300,8 +313,9 @@
               line-height: 1.7;
               margin-top: 0.5rem;
             "
+            data-en="Layer separation, DTOs, repositories and services."
           >
-            Separación de capas, DTOs, repositorios, servicios.
+            Separación de capas, DTOs, repositorios y servicios.
           </p>
           <div class="skill-tags">
             <span class="skill-tag">Clean Architecture</span>
@@ -316,10 +330,10 @@
 
     <!-- Projects -->
     <section id="projects">
-      <div class="section-label">03 — Proyectos</div>
+      <div class="section-label" data-en="03 — Projects">03 — Proyectos</div>
 
       <div class="projects-filter">
-        <button class="filter-btn active" onclick="filterProjects('all', this)">
+        <button class="filter-btn active" data-en="All" onclick="filterProjects('all', this)">
           Todos
         </button>
         <button class="filter-btn" onclick="filterProjects('fullstack', this)">
@@ -327,6 +341,12 @@
         </button>
         <button class="filter-btn" onclick="filterProjects('backend', this)">
           Backend
+        </button>
+        <button class="filter-btn" data-en="Cloud" onclick="filterProjects('cloud', this)">
+          Nube
+        </button>
+        <button class="filter-btn" onclick="filterProjects('plugins', this)">
+          Plugins
         </button>
       </div>
 
@@ -341,7 +361,10 @@
             <h3 class="project-title">Tecnology Inventory Juanfe</h3>
           </div>
           <div>
-            <p class="project-desc">
+            <p
+              class="project-desc"
+              data-en="Technology inventory system for an organization operating in four cities. I migrated 363 assets from Excel and added monthly audits, an immutable status history, asset assignments and a real-time dashboard."
+            >
               Sistema de gestión de inventario tecnológico para una organización
               con activos distribuidos en 4 ciudades. Migración de 363 activos
               desde Excel, módulo de inventario mensual con auditoría, historial
@@ -395,7 +418,7 @@
                     d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
                   />
                 </svg>
-                Demo en vivo
+                <span data-en="Live demo">Demo en vivo</span>
               </a>
             </div>
           </div>
@@ -408,7 +431,10 @@
           </div>
           <div class="project-num">02</div>
           <h3 class="project-title">Juanfe logis</h3>
-          <p class="project-desc">
+          <p
+            class="project-desc"
+            data-en="Warehouse inventory system that tracks stock by box and location. Staff can record incoming and outgoing goods and process returns."
+          >
             Sistema de inventario logístico que maneja productos existentes en
             diferentes cajas (Boxes), y estas cajas existen en bodegas. Controla
             el stock mediante una tabla intermedia, permitiendo gestionar
@@ -458,19 +484,22 @@
                   d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
                 />
               </svg>
-              Demo en vivo
+              <span data-en="Live demo">Demo en vivo</span>
             </a>
           </div>
         </div>
 
         <div class="project-card" data-category="fullstack">
           <div class="project-meta">
-            <span class="project-type">Full Stack (Mobile)</span>
+            <span class="project-type" data-en="Full Stack (Mobile)">Full Stack (Móvil)</span>
             <span class="project-year">2026</span>
           </div>
           <div class="project-num">03</div>
           <h3 class="project-title">MoneyWIse</h3>
-          <p class="project-desc">
+          <p
+            class="project-desc"
+            data-en="Mobile app for tracking personal income and expenses, with a dashboard that updates in real time."
+          >
             Aplicación Móvil para la gestión de finanzas personales, que permite
             llevar un control de ingresos y gastos, mostrando un dashboard con
             estadísticas en tiempo real.
@@ -510,7 +539,10 @@
           </div>
           <div class="project-num">04</div>
           <h3 class="project-title">Library Online</h3>
-          <p class="project-desc">
+          <p
+            class="project-desc"
+            data-en="Online library system for managing books, members, loans and returns, with real-time statistics."
+          >
             Sistema de gestión de biblioteca en línea, que permite llevar un
             control de libros, usuarios, préstamos, devoluciones y estadísticas
             en tiempo real.
@@ -551,13 +583,15 @@
             <span class="project-year">2025</span>
           </div>
           <div class="project-num">05</div>
-          <h3 class="project-title">Sistemas de gestion de reservas</h3>
-          <p class="project-desc">
-            Livex es una app mobile para la reserva de pasadias por parte de
-            turista, donde tambien se implementaron 2 apps webs para la
-            administracion de los resorts y la administracion de las reservas
-            por parte de los resorts. Mi participacion fue mas desarrollo
-            backend y frontend web.
+          <h3 class="project-title">TravelOS</h3>
+          <p
+            class="project-desc"
+            data-en="TravelOS connects mobile day pass bookings with the tools hotels and resorts use to manage rooms, experiences and availability. I worked on the backend and the web dashboards."
+          >
+            TravelOS conecta la reserva de pasadías desde el móvil con la gestión
+            de habitaciones, experiencias y disponibilidad de los establecimientos
+            turísticos. Participé en el desarrollo del backend y de los paneles
+            web de administración.
           </p>
           <div class="project-stack">
             <span class="stack-tag">Ionic</span>
@@ -571,22 +605,26 @@
             <span class="stack-tag">JWT</span>
           </div>
           <div class="project-links">
-            <a href="https://livex-landing.vercel.app" class="project-link">
+            <a
+              href="https://travelos.zekrost.com/business/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
               <svg
                 width="10"
                 height="10"
                 viewBox="0 0 24 24"
-                fill="currentColor"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
               >
                 <path
-                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                  d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
                 />
               </svg>
-              Landing
+              <span data-en="TravelOS Business login">Acceso a TravelOS Business</span>
             </a>
-            <p class="project-desc">
-              No hay enlace publico ya que es un proyecto privado.
-            </p>
           </div>
         </div>
 
@@ -598,12 +636,14 @@
             <span class="project-year">2024</span>
           </div>
           <div class="project-num">06</div>
-          <h3 class="project-title">Sistema de gestion de ingreso</h3>
-          <p class="project-desc">
-            Sistema de gestion de ingreso bibliotecario, permite a estudiantes y
-            docentes ingresar mediante reconocimiento facial e interactuar con
-            voz, esto permite llevar un control de los ingresos y egresos de la
-            biblioteca.
+          <h3 class="project-title" data-en="Library access control">Control de acceso a la biblioteca</h3>
+          <p
+            class="project-desc"
+            data-en="Library access system that records when students and faculty enter and leave using facial recognition and voice interaction."
+          >
+            Sistema de control de acceso a la biblioteca que registra entradas y
+            salidas de estudiantes y docentes mediante reconocimiento facial e
+            interacción por voz.
           </p>
           <div class="project-stack">
             <span class="stack-tag">Python</span>
@@ -639,15 +679,15 @@
             <span class="project-year">2024</span>
           </div>
           <div class="project-num">07</div>
-          <h3 class="project-title">
-            Sistema de evaluacion de parques industriales
-          </h3>
-          <p class="project-desc">
-            Sistema de evaluacion de parques industriales, permite evaluar a los
-            administradores los parques industriales y pasarlos a eco
-            industriales dependiendo de cierta logica de negocio establecida
-            legalmente, en el cual contribui con el analisis y desarrollo
-            backend de este.
+          <h3 class="project-title" data-en="Industrial park assessment">Evaluación de parques industriales</h3>
+          <p
+            class="project-desc"
+            data-en="Tool for assessing whether an industrial park meets the legal criteria for eco-industrial classification. I helped analyze the requirements and build the backend."
+          >
+            Herramienta para evaluar si un parque industrial cumple los criterios
+            legales para obtener la clasificación de parque ecoindustrial.
+            Participé en el análisis de los requisitos y en el desarrollo del
+            backend.
           </p>
           <div class="project-stack">
             <span class="stack-tag">Python</span>
@@ -657,8 +697,8 @@
             <span class="stack-tag">Docker</span>
           </div>
           <div class="project-links">
-            <p class="project-desc">
-              No hay enlace publico ya que es un proyecto privado.
+            <p class="project-desc" data-en="Private project. No public link is available.">
+              Proyecto privado sin enlace público.
             </p>
           </div>
         </div>
@@ -671,44 +711,42 @@
             <span class="project-year">2023</span>
           </div>
           <div class="project-num">08</div>
-          <h3 class="project-title">Inmobiliaria CRM</h3>
-          <p class="project-desc">
-            Sistema de gestión de propiedades para inmobiliarias, que permite
-            llevar un control de propiedades, clientes, visitas, reservas,
-            ventas y estadísticas en tiempo real. Mi parte fue el desarrollo de
-            la API REST con Go y PostgreSQL, implemente JWT para la
-            autenticación y autorización, Docker para el despliegue y conexion a
-            API de whatsapp para el envio de notificaciones.
+          <h3 class="project-title" data-en="Real estate CRM">CRM inmobiliario</h3>
+          <p
+            class="project-desc"
+            data-en="Real estate CRM for managing properties, clients, visits, bookings and sales with real-time reporting. I built the REST API with Go and PostgreSQL, implemented JWT authentication and authorization, integrated WhatsApp notifications and used Docker for deployment."
+          >
+            CRM para gestionar propiedades, clientes, visitas, reservas y ventas
+            con estadísticas en tiempo real. Desarrollé la API REST con Go y
+            PostgreSQL, implementé autenticación y autorización con JWT e integré
+            las notificaciones de WhatsApp. Usé Docker para el despliegue.
           </p>
           <div class="project-stack">
             <span class="stack-tag">Go</span>
             <span class="stack-tag">PostgreSQL</span>
             <span class="stack-tag">Docker</span>
           </div>
-          <p class="project-desc">
-            Este proyecto fue desarrollado para una empresa de bienes raices en
-            Colombia. no hay enlace publico ya que es un proyecto privado.
+          <p class="project-desc" data-en="Private project for a Colombian real estate company.">
+            Proyecto privado para una inmobiliaria en Colombia.
           </p>
         </div>
 
         <div class="project-card" data-category="fullstack">
           <div class="project-meta">
-            <span class="project-type">Full Stack (Web + Mobile)</span>
+            <span class="project-type" data-en="Full Stack (Web + Mobile)">Full Stack (Web + Móvil)</span>
             <span class="project-year">2025</span>
           </div>
           <div class="project-num">09</div>
-          <h3 class="project-title">
-            Sistema de Rastreo y Entrega de Paquetes
-          </h3>
-          <p class="project-desc">
-            Proyecto de grado tecnólogo desarrollado en equipo (2 personas).
-            Plataforma integral para la gestión y rastreo de paquetería en
-            tiempo real. El remitente envía paquetes que el cliente gestiona, el
-            coordinador los agrupa en órdenes de entrega y las asigna a
-            conductores. Los conductores acceden a través de una aplicación
-            mobile con GPS tracking en vivo mediante WebSockets. El cliente y
-            coordinador rastrean entregas en tiempo real desde la plataforma
-            web.
+          <h3 class="project-title">ProTrack</h3>
+          <p
+            class="project-desc"
+            data-en="Last-mile delivery platform running in production. Coordinators group packages into delivery orders and assign them to drivers. The mobile app streams GPS updates over WebSockets so customers and coordinators can track deliveries live and view proof of delivery."
+          >
+            Plataforma de última milla en producción. Los coordinadores agrupan
+            paquetes en órdenes y las asignan a conductores. La app móvil
+            transmite la ubicación GPS por WebSockets para que clientes y
+            coordinadores sigan cada entrega en vivo y consulten el comprobante de
+            entrega.
           </p>
           <div class="project-stack">
             <span class="stack-tag">Golang</span>
@@ -717,41 +755,54 @@
             <span class="stack-tag">Ionic</span>
             <span class="stack-tag">Angular</span>
             <span class="stack-tag">TypeScript</span>
-            <span class="stack-tag">PostgreSQL + Posgis</span>
+            <span class="stack-tag">PostgreSQL + PostGIS</span>
             <span class="stack-tag">WebSockets</span>
             <span class="stack-tag">Docker</span>
             <span class="stack-tag">JWT</span>
-            <span class="stack-tag">GPS Tracking</span>
+            <span class="stack-tag" data-en="GPS tracking">Rastreo GPS</span>
           </div>
           <div class="project-links">
-            <p class="project-desc">
-              Proyecto académico de universidad - Repositorio privado. No en
-              producción.
-            </p>
+            <a
+              href="https://protrack.zekrost.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <svg
+                width="10"
+                height="10"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
+                />
+              </svg>
+              <span data-en="Visit ProTrack">Ver ProTrack</span>
+            </a>
           </div>
         </div>
 
-        <div class="project-card" data-category="backend">
+        <div class="project-card" data-category="backend cloud">
           <div class="project-meta">
             <span class="project-type" style="color: var(--accent3)"
-              >Infrastructure as Code</span
+              data-en="Infrastructure as Code">Infraestructura como código</span
             >
-            <span class="project-year">2026 — En desarrollo</span>
+            <span class="project-year" data-en="2026 — In development">2026 — En desarrollo</span>
           </div>
           <div class="project-num">10</div>
           <h3 class="project-title">AWS Terraform High Availability</h3>
-          <p class="project-desc">
-            Arquitectura modular de alta disponibilidad en AWS implementada con
-            Terraform. Diseño escalable con recursos optimizados: múltiples VPCs
-            con subnets en diferentes Availability Zones, Application Load
-            Balancer con Auto Scaling Groups para EC2, NAT Gateway para acceso
-            seguro, EFS para almacenamiento compartido y SES para notificaciones
-            de email. Implementación 100% modularizada para evitar acoplamiento
-            y facilitar reutilización y mantenimiento. (Plus principal, no
-            comprar una base de datos adminsitrada, si no integrar la base de
-            datos como imagen en una EC2 aparte sin ASG y conectada a el EFS
-            para alojar sus volumenes por si ocurre una perdida de la
-            instancia.)
+          <p
+            class="project-desc"
+            data-en="Modular AWS infrastructure built with Terraform. A load balancer distributes requests across EC2 instances that scale automatically in multiple availability zones. The database runs in a container on a separate instance and stores its volumes on EFS so data survives instance replacement."
+          >
+            Infraestructura modular en AWS con Terraform. Un balanceador
+            distribuye las solicitudes entre instancias EC2 con escalado
+            automático en varias zonas de disponibilidad. La base de datos se
+            ejecuta en un contenedor en una instancia independiente y guarda los
+            volúmenes en EFS para conservarlos si se reemplaza la instancia.
           </p>
           <div class="project-stack">
             <span class="stack-tag">Terraform</span>
@@ -763,7 +814,7 @@
             <span class="stack-tag">NAT Gateway</span>
             <span class="stack-tag">EFS</span>
             <span class="stack-tag">SES</span>
-            <span class="stack-tag">Modules</span>
+            <span class="stack-tag" data-en="Modules">Módulos</span>
           </div>
           <div class="project-links">
             <a
@@ -785,28 +836,195 @@
             </a>
           </div>
         </div>
+
+        <div class="project-card" data-category="backend cloud">
+          <div class="project-meta">
+            <span class="project-type" data-en="AWS lab">Laboratorio AWS</span>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-num">11</div>
+          <h3 class="project-title">tx-risk-lab</h3>
+          <p
+            class="project-desc"
+            data-en="A Go API lab for assessing transaction risk. The API saves each transaction and its event together in PostgreSQL. If SQS is unavailable, a background worker retries delivery. Eleven Terraform modules define both staging and production environments on AWS."
+          >
+            Laboratorio de una API en Go que evalúa el riesgo de transacciones.
+            Guarda cada operación y su evento en una misma transacción de
+            PostgreSQL. Si SQS falla, un proceso en segundo plano reintenta el
+            envío. Once módulos de Terraform permiten configurar los entornos de
+            pruebas y producción en AWS.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Go</span>
+            <span class="stack-tag">Terraform</span>
+            <span class="stack-tag">AWS</span>
+            <span class="stack-tag">ECS Fargate</span>
+            <span class="stack-tag">PostgreSQL</span>
+            <span class="stack-tag">Redis</span>
+            <span class="stack-tag">SQS</span>
+            <span class="stack-tag">CloudWatch</span>
+            <span class="stack-tag">Jenkins</span>
+          </div>
+          <div class="project-links">
+            <a
+              href="https://github.com/Juan-Barraza/tx-risk-lab"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <svg
+                width="10"
+                height="10"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend cloud">
+          <div class="project-meta">
+            <span class="project-type" data-en="AWS lab">Laboratorio AWS</span>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-num">12</div>
+          <h3 class="project-title">Orders Lab</h3>
+          <p
+            class="project-desc"
+            data-en="Serverless payments lab on AWS using PayPal Sandbox. A Step Functions saga reserves the order and waits for approval. A webhook captures payment if the buyer never returns to the app. The saga cancels the order if payment fails or 30 minutes elapse."
+          >
+            Laboratorio de pagos sin servidor en AWS con PayPal Sandbox. Una saga
+            de Step Functions reserva el pedido y espera la aprobación. Si el
+            comprador no vuelve a la aplicación, un webhook captura el pago. Si
+            falla el cobro o pasan 30 minutos, la saga cancela el pedido.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Terraform</span>
+            <span class="stack-tag">AWS</span>
+            <span class="stack-tag">API Gateway</span>
+            <span class="stack-tag">Cognito</span>
+            <span class="stack-tag">Lambda</span>
+            <span class="stack-tag">Step Functions</span>
+            <span class="stack-tag">DynamoDB</span>
+            <span class="stack-tag">PayPal Sandbox</span>
+          </div>
+          <div class="project-links">
+            <a
+              href="https://github.com/Juan-Barraza/aws-serverless-payments-lab"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <svg
+                width="10"
+                height="10"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="plugins">
+          <div class="project-meta">
+            <span class="project-type" data-en="AI plugin">Plugin de IA</span>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-num">13</div>
+          <h3 class="project-title">agent-memory</h3>
+          <p
+            class="project-desc"
+            data-en="Local memory plugin for AI agents built for the DevFest Cartagena 2026 hackathon. It stores goals, decisions and open tasks in a SQLite database for each project. MCP lets you resume work in another agent with relevant context and a default limit of 400 tokens."
+          >
+            Plugin de memoria local para agentes de IA creado para el hackatón de
+            DevFest Cartagena 2026. Guarda objetivos, decisiones y pendientes en
+            SQLite por proyecto. Permite retomar el trabajo en otro agente
+            mediante MCP y recupera solo el contexto relevante, con un límite
+            predeterminado de 400 tokens.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">SQLite</span>
+            <span class="stack-tag">MCP</span>
+            <span class="stack-tag">Claude Code</span>
+            <span class="stack-tag">Codex</span>
+            <span class="stack-tag">OpenCode</span>
+            <span class="stack-tag">Antigravity</span>
+          </div>
+          <div class="project-links">
+            <a
+              href="https://github.com/Juan-Barraza/better_memory_ai_plugin"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <svg
+                width="10"
+                height="10"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                />
+              </svg>
+              GitHub
+            </a>
+            <a
+              href="https://juan-barraza.github.io/better_memory_ai_plugin/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <svg
+                width="10"
+                height="10"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
+                />
+              </svg>
+              Docs
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="contact-section">
-      <div class="contact-bg">Hablemos</div>
+      <div class="contact-bg" data-en="Let’s talk">Hablemos</div>
       <div
         class="section-label"
+        data-en="04 — Contact"
         style="justify-content: center; margin-bottom: 3rem"
       >
         04 — Contacto
       </div>
       <h2 class="contact-headline fade-up">
-        ¿Tienes un proyecto<br />en mente?
+        <span data-en="Have a project">¿Tienes un proyecto</span><br /><span data-en="in mind?">en mente?</span>
       </h2>
       <p class="contact-sub fade-up">
-        Abierto a oportunidades freelance, roles full-time<br />
-        y colaboraciones interesantes.
+        <span data-en="Open to freelance projects, full-time roles">Abierto a proyectos freelance, empleos a tiempo completo</span><br />
+        <span data-en="and interesting collaborations.">y colaboraciones interesantes.</span>
       </p>
       <div class="contact-links fade-up">
         <a href="mailto:barrazapadilla2004@gmail.com" class="btn btn-primary">
-          Contactame
+          <span data-en="Get in touch">Contáctame</span>
           <svg
             width="12"
             height="12"
@@ -834,8 +1052,8 @@
     </section>
 
     <footer>
-      <p>© 2026 <span>Juan Barraza</span>. Todos los derechos reservados.</p>
-      <p>Diseñado y construido con <span>♥</span></p>
+      <p>© 2026 <span>Juan Barraza</span>. <bdi data-en="All rights reserved.">Todos los derechos reservados.</bdi></p>
+      <p><bdi data-en="Designed and built with">Diseñado y construido con</bdi> <span>♥</span></p>
     </footer>
 
     <script src="js/script.js"></script>
