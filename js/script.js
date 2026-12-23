@@ -1,3 +1,51 @@
+// Spanish is the HTML fallback. Translate only text, preserving icons and links.
+const languageToggle = document.getElementById('languageToggle');
+const languageKey = 'portfolio-language';
+const translations = Array.from(document.querySelectorAll('[data-en]'), element => ({
+    element,
+    es: element.textContent.trim(),
+    en: element.dataset.en
+}));
+
+function initialLanguage() {
+    try {
+        const saved = localStorage.getItem(languageKey);
+        if (saved === 'en' || saved === 'es') return saved;
+    } catch {
+        // Storage may be disabled by the browser.
+    }
+
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+    for (const locale of languages) {
+        const language = locale?.toLowerCase().split('-')[0];
+        if (language === 'es' || language === 'en') return language;
+    }
+    return 'es';
+}
+
+function setLanguage(language) {
+    document.documentElement.lang = language;
+    translations.forEach(item => {
+        item.element.textContent = item[language];
+    });
+
+    const label = language === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish';
+    languageToggle.textContent = language === 'es' ? 'EN' : 'ES';
+    languageToggle.title = label;
+    languageToggle.setAttribute('aria-label', label);
+}
+
+setLanguage(initialLanguage());
+languageToggle.addEventListener('click', () => {
+    const language = document.documentElement.lang === 'es' ? 'en' : 'es';
+    setLanguage(language);
+    try {
+        localStorage.setItem(languageKey, language);
+    } catch {
+        // The selection still works for the current page.
+    }
+});
+
 // Custom cursor
 const cursor = document.getElementById('cursor');
 const ring = document.getElementById('cursorRing');
@@ -48,16 +96,18 @@ const observer = new IntersectionObserver(entries => {
 
 document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
+const projectCards = document.querySelectorAll('.project-card');
+document.querySelectorAll('[data-project-count]').forEach(counter => {
+    counter.textContent = projectCards.length;
+});
+
 // Project filter
 function filterProjects(cat, btn) {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.projects-filter .filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
 
-    document.querySelectorAll('.project-card').forEach(card => {
-        if (cat === 'all' || card.dataset.category === cat) {
-            card.style.display = 'flex';
-        } else {
-            card.style.display = 'none';
-        }
+    projectCards.forEach(card => {
+        const matches = cat === 'all' || card.dataset.category.split(' ').includes(cat);
+        card.style.display = matches ? '' : 'none';
     });
 }
